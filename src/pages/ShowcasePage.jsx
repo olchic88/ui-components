@@ -754,41 +754,6 @@ export default function Showcase() {
           ]}
         />
       </section>
-      <section className="showcase">
-        <h2 className="section-title">Marketing Landing Page (React)</h2>
-        <Link to="/marketing" className="view-full-link">
-          View full page
-          <LinkIcon />
-        </Link>
-      </section>
-      <section className="showcase">
-        <h2 className="section-title">Features Page (React)</h2>
-        <Link to="/features" className="view-full-link">
-          View full page
-          <LinkIcon />
-        </Link>
-      </section>
-      <section className="showcase">
-        <h2 className="section-title">Pricing Page (React)</h2>
-        <Link to="/pricing" className="view-full-link">
-          View full page
-          <LinkIcon />
-        </Link>
-      </section>
-      <section className="showcase">
-        <h2 className="section-title">About Us Page (React)</h2>
-        <Link to="/about" className="view-full-link">
-          View full page
-          <LinkIcon />
-        </Link>
-      </section>
-      <section className="showcase">
-        <h2 className="section-title">Contact Us Page (React)</h2>
-        <Link to="/contact" className="view-full-link">
-          View full page
-          <LinkIcon />
-        </Link>
-      </section>
     </main>
   );
 }
