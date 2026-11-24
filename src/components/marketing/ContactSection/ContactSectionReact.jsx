@@ -13,6 +13,7 @@ export default function ContactSectionReact({
   isSubmitting,
   isSuccess,
   onReset,
+  nameInputRef,
 }) {
   const [errors, setErrors] = useState({ name: "", email: "", message: "" });
   const [message, setMessage] = useState("");
@@ -139,6 +140,7 @@ export default function ContactSectionReact({
                   </label>
                   <input
                     onChange={() => handleInputChange("name")} // очищаем ошибку при вводе
+                    ref={nameInputRef}
                     id="name"
                     type="text"
                     name="name"

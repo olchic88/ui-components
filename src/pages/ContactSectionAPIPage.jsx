@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import ContactSectionReact from "../components/marketing/ContactSection/ContactSectionReact";
 import { AddressIcon, PhoneIcon, EmailIcon } from "../icons";
 
-export default function ContactSectionAPIPage() {
+export default function ContactSectionAPIPage({ nameInputRef }) {
   const [toast, setToast] = useState(null);
   // toast = { type: "success" | "error", message: string }
 
@@ -85,19 +85,22 @@ export default function ContactSectionAPIPage() {
           isSuccess={isSuccess} // for success confirmation
           onReset={() => setIsSuccess(false)} // for "Send another message button" to delete confirmation overlay
           isSubmitting={mutation.isPending} // to disable the button
+          nameInputRef={nameInputRef}
         />
       </div>
 
-      <div className={`toast ${toast ? "toast-visible" : ""}`}>
-        {toast?.type === "error" && (
-          <div className={`toast-content toast-content-error`}>
-            <p className={`toast-badge toast-badge-error`}>
-              {toast.type[0].toUpperCase() + toast.type.substring(1)}
-            </p>
-            <p>{toast.message}</p>
-          </div>
-        )}
-      </div>
+      {toast && (
+        <div className={`toast toast-visible`}>
+          {toast?.type === "error" && (
+            <div className={`toast-content toast-content-error`}>
+              <p className={`toast-badge toast-badge-error`}>
+                {toast.type[0].toUpperCase() + toast.type.substring(1)}
+              </p>
+              <p>{toast.message}</p>
+            </div>
+          )}
+        </div>
+      )}
     </>
   );
 }
