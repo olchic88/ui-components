@@ -1,28 +1,32 @@
-import blogCard1 from "./blog-card-1.jpg";
+import blogCard1 from "./blog-card-1.webp";
 import "./blogCard.css";
 
 export default function BlogCardHTML() {
   return (
-    <div className="blog-card">
+    <article className="blog-card">
       <img
         className="blog-card-img"
         src={blogCard1}
         alt="Beautifully designed living room with modern decor"
-        width={340}
-        height={288}
+        width={640}
+        height={640}
       />
       <div className="blog-card-content">
         <span className="badge badge-success blog-card-badge">Interior</span>
         <div className="blog-card-info">
           <div className="blog-card-title-desc">
-            <h3 className="blog-card-title">Top 5 Living Room Inspirations</h3>
+            <h4 className="blog-card-title">Top 5 Living Room Inspirations</h4>
             <p className="blog-card-text">
               Curated vibrants colors for your living, make it pop & calm in the
               same time.
             </p>
           </div>
 
-          <a className="blog-card-btn" href="#">
+          <a
+            className="blog-card-link"
+            href="#"
+            onClick={(event) => event.preventDefault()}
+          >
             Read more
             <svg
               width="20"
@@ -39,6 +43,6 @@ export default function BlogCardHTML() {
           </a>
         </div>
       </div>
-    </div>
+    </article>
   );
 }
