@@ -1,4 +1,4 @@
-import "./heroSectionFeatureBullets.css";
+import "./heroSectionFeatures.css";
 import prismFeatureBullets from "./prismFeatureBullets.webp";
 
 export default function HeroSectionFeatureBulletsHTML() {

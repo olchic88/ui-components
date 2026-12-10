@@ -1,13 +1,13 @@
 import CookieConsentReact from "../components/marketing/CookieConsent/CookieConsentReact";
-import HeroSectionFeatureBulletsReact from "../components/marketing/HeroSectionFeatureBullets/HeroSectionFeatureBulletsReact";
-import prismFeatureBullets from "../components/marketing/HeroSectionFeatureBullets/prismFeatureBullets.webp";
+import HeroSectionFeaturesReact from "../components/marketing/HeroSectionFeatures/HeroSectionFeaturesReact";
+import prismFeatureBullets from "../components/marketing/HeroSectionFeatures/prismFeatureBullets.webp";
 
 export default function CookieConsentReactPage() {
   return (
     <div className="fullpage">
       <title>Cookie Consent</title>
       <main>
-        <HeroSectionFeatureBulletsReact
+        <HeroSectionFeaturesReact
           title="Premium abstract images"
           bullets={[
             { id: 1, text: "Minimum 5K image resolution" },

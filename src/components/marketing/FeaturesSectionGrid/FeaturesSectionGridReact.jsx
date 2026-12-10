@@ -1,7 +1,7 @@
 import SectionHeaderReact from "../SectionHeader/SectionHeaderReact";
-import "./featureSectionGrid.css";
+import "./featuresSectionGrid.css";
 
-export default function FeatureSectionGridReact({ features }) {
+export default function FeaturesSectionGridReact({ features }) {
   return (
     <section className="feature-section-grid">
       <SectionHeaderReact

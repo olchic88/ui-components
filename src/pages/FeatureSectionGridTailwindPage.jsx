@@ -1,14 +1,14 @@
-import FeatureSectionGridTailwind from "../components/marketing/FeatureSectionGrid/FeatureSectionGridTailwind";
-import { featureSectionGridData } from "../components/marketing/FeatureSectionGrid/featureSectionGridData";
+import FeaturesSectionGridTailwind from "../components/marketing/FeaturesSectionGrid/FeaturesSectionGridTailwind";
+import { featuresSectionGridData } from "../components/marketing/FeaturesSectionGrid/featuresSectionGridData";
 
-export default function FeatureSectionGridTailwindPage() {
-    return (
-        <>
-        <title>Feature Section Grid</title>
-        <FeatureSectionGridTailwind
-        {...featureSectionGridData}
+export default function FeaturesSectionGridTailwindPage() {
+  return (
+    <>
+      <title>Feature Section Grid</title>
+      <FeaturesSectionGridTailwind
+        {...featuresSectionGridData}
         fullpage={true}
-        />
-        </>
-    )
+      />
+    </>
+  );
 }

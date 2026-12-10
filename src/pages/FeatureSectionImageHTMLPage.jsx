@@ -1,10 +1,10 @@
-import FeatureSectionImageHTML from "../components/marketing/FeatureSectionImage/FeatureSectionImageHTML";
+import FeaturesSectionImageHTML from "../components/marketing/FeaturesSectionImage/FeaturesSectionImageHTML";
 
-export default function FeatureSectionImageHTMLPage({side}) {
+export default function FeaturesSectionImageHTMLPage({ side }) {
   return (
     <div className="fullpage">
       <title>Feature Section Side Image</title>
-      <FeatureSectionImageHTML side={side} heading={false} />
+      <FeaturesSectionImageHTML side={side} heading={false} />
     </div>
   );
 }

@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import "./heroSectionFeatureBullets.css";
+import "./heroSectionFeatures.css";
 import ButtonReact from "../../../ui/Button/ButtonReact";
 
 export default function HeroSectionFeatureBulletsReact({

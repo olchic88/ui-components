@@ -1,10 +1,10 @@
-import FeatureSectionGridHTML from "..//components/marketing/FeatureSectionGrid/FeatureSectionGridHTML";
+import FeaturesSectionGridHTML from "../components/marketing/FeaturesSectionGrid/FeaturesSectionGridHTML";
 
-export default function FeatureSectionGridHTMLPage() {
-    return (
-        <div className="fullpage">
-            <title>Feature Section Grid</title>
-            <FeatureSectionGridHTML/>
-        </div>
-    )
+export default function FeaturesSectionGridHTMLPage() {
+  return (
+    <div className="fullpage">
+      <title>Feature Section Grid</title>
+      <FeaturesSectionGridHTML />
+    </div>
+  );
 }

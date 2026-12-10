@@ -1,9 +1,9 @@
-import "./featureSectionImage.css";
+import "./featuresSectionImage.css";
 
 import unsplashLeft from "./unsplashLeft.webp";
 import unsplashRight from "./unsplashRight.webp";
 
-export default function FeatureSectionImage({ side }) {
+export default function FeaturesSectionImageHTML({ side }) {
   return (
     <>
       {side === "right" && (

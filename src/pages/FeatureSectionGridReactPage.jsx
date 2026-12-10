@@ -1,11 +1,11 @@
-import FeatureSectionGridReact from "../components/marketing/FeatureSectionGrid/FeatureSectionGridReact";
-import { featureSectionGridData } from "../components/marketing/FeatureSectionGrid/featureSectionGridData";
+import FeaturesSectionGridReact from "../components/marketing/FeaturesSectionGrid/FeaturesSectionGridReact";
+import { featuresSectionGridData } from "../components/marketing/FeaturesSectionGrid/featuresSectionGridData";
 
-export default function FeatureSectionGridReactPage() {
-    return (
-            <div className="fullpage">
-                <title>Feature Section Grid</title>
-                <FeatureSectionGridReact {...featureSectionGridData}/>
-            </div>
-        )
+export default function FeaturesSectionGridReactPage() {
+  return (
+    <div className="fullpage">
+      <title>Feature Section Grid</title>
+      <FeaturesSectionGridReact {...featuresSectionGridData} />
+    </div>
+  );
 }

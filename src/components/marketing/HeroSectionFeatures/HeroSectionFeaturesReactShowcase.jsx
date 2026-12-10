@@ -1,11 +1,11 @@
-import HeroSectionFeatureBulletsReact from "./HeroSectionFeatureBulletsReact";
-import prismFeatureBullets from "../HeroSectionFeatureBullets/prismFeatureBullets.webp";
+import HeroSectionFeaturesReact from "../HeroSectionFeatures/HeroSectionFeaturesReact";
+import prismFeatureBullets from "../HeroSectionFeatures/prismFeatureBullets.webp";
 
-export default function HeroSectionFeatureBulletsReactShowcase() {
+export default function HeroSectionFeaturesReactShowcase() {
   return (
     <div className="container-section">
       <div className="hero-section-feature-bullets-showcase">
-        <HeroSectionFeatureBulletsReact
+        <HeroSectionFeaturesReact
           title="Premium abstract images"
           bullets={[
             { id: 1, text: "Minimum 5K image resolution" },

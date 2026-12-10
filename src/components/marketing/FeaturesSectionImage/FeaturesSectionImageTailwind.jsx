@@ -1,4 +1,4 @@
-export default function FeatureSectionImageTailwind({
+export default function FeaturesSectionImageTailwind({
   side,
   supportingText,
   title,

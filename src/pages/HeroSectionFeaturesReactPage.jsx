@@ -1,11 +1,11 @@
-import HeroSectionFeatureBulletsTailwind from "../components/marketing/HeroSectionFeatureBullets/HeroSectionFeatureBulletsTailwind";
-import prismFeatureBullets from "../components/marketing/HeroSectionFeatureBullets/prismFeatureBullets.webp";
+import HeroSectionFeaturesReact from "../components/marketing/HeroSectionFeatures/HeroSectionFeaturesReact";
+import prismFeatureBullets from "../components/marketing/HeroSectionFeatures/prismFeatureBullets.webp";
 
-export default function HeroSectionFeatureBulletsTailwindPage() {
+export default function HeroSectionFeaturesReactPage() {
   return (
-    <>
+    <div className="fullpage">
       <title>Hero Section Feature Bullets</title>
-      <HeroSectionFeatureBulletsTailwind
+      <HeroSectionFeaturesReact
         title="Premium abstract images"
         bullets={[
           { id: 1, text: "Minimum 5K image resolution" },
@@ -16,8 +16,7 @@ export default function HeroSectionFeatureBulletsTailwindPage() {
         alt="Colorful abstract geometric shapes"
         width={696}
         height={526}
-        fullpage={true}
       />
-    </>
+    </div>
   );
 }

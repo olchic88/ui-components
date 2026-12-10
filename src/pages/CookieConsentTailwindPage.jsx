@@ -1,6 +1,6 @@
 import CookieConsentTailwind from "../components/marketing/CookieConsent/CookieConsentTailwind";
-import HeroSectionFeatureBulletsReact from "../components/marketing/HeroSectionFeatureBullets/HeroSectionFeatureBulletsReact";
-import prismFeatureBullets from "../components/marketing/HeroSectionFeatureBullets/prismFeatureBullets.webp";
+import HeroSectionFeaturesReact from "../components/marketing/HeroSectionFeatures/HeroSectionFeaturesReact";
+import prismFeatureBullets from "../components/marketing/HeroSectionFeatures/prismFeatureBullets.webp";
 
 export default function CookieConsentTailwindPage() {
   return (

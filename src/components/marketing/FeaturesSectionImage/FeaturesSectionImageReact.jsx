@@ -1,7 +1,7 @@
 import SectionHeaderReact from "../SectionHeader/SectionHeaderReact";
-import "./featureSectionImage.css";
+import "./featuresSectionImage.css";
 
-export default function FeatureSectionImageReact({
+export default function FeaturesSectionImageReact({
   side,
   features,
   image,

@@ -1,4 +1,4 @@
-export default function FeatureSectionGridTailwind({
+export default function FeaturesSectionGridTailwind({
   supportingText,
   title,
   subtitle,

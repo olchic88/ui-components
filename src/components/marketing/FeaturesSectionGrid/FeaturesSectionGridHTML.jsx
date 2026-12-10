@@ -1,7 +1,7 @@
-import "./featureSectionGrid.css";
+import "./featuresSectionGrid.css";
 import "../SectionHeader/sectionHeader.css";
 
-export default function FeatureSectionGridHTML() {
+export default function FeaturesSectionGridHTML() {
   return (
     <div className="container-section">
       <div className="feature-section-grid feature-section-grid-showcase">

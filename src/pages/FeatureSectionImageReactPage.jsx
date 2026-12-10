@@ -1,11 +1,15 @@
-import FeatureSectionImageReact from "../components/marketing/FeatureSectionImage/FeatureSectionImageReact";
-import { featureSectionImageData } from "../components/marketing/FeatureSectionImage/featureSectionImageData";
+import FeaturesSectionImageReact from "../components/marketing/FeaturesSectionImage/FeaturesSectionImageReact";
+import { featuresSectionImageData } from "../components/marketing/FeaturesSectionImage/featuresSectionImageData";
 
 export default function FeatureSectionImageReactPage({ side }) {
   return (
     <div className="fullpage">
       <title>Feature Section Side Image</title>
-      <FeatureSectionImageReact side={side} heading={false} {...featureSectionImageData[side]} />
+      <FeaturesSectionImageReact
+        side={side}
+        heading={false}
+        {...featuresSectionImageData[side]}
+      />
     </div>
   );
 }
