@@ -41,7 +41,7 @@ function App() {
             path="/"
             element={
               <>
-                <header id="header">
+                <header className="showcase-header">
                   <h1>UI Components</h1>
                 </header>
                 <ShowcasePage />

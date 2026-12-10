@@ -1,3 +1,4 @@
+import "../components/showcase/showcase.css";
 import TestimonialCardShowcase from "../components/showcase/TestimonialCardShowcase.jsx";
 import BlogCardShowcase from "../components/showcase/BlogCardShowcase.jsx";
 import ProfileCardShowcase from "../components/showcase/ProfileCardShowcase.jsx";
