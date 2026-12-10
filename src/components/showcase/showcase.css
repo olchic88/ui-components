@@ -20,6 +20,10 @@
   padding-bottom: 40px;
 }
 
+.showcase + .showcase {
+  margin-top: 40px;
+}
+
 .showcase-title {
   font-size: 1.12rem;
   font-weight: 600;
