@@ -54,11 +54,5 @@
   font-weight: 400;
   color: var(--color-secondary);
   flex-grow: 1;
-  overflow-wrap: break-word;
-}
-
-@media (min-width: 768px) {
-}
-
-@media (min-width: 1440px) {
+  overflow-wrap: anywhere;
 }

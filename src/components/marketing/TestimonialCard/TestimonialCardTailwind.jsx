@@ -3,30 +3,27 @@ export default function TestimonialCardTailwind({
   name,
   username,
   text,
-  className,
+  className = "",
 }) {
   return (
     <figure
       className={`
     flex flex-col gap-4
-    w-full
-    max-w-[340px]
-    p-6 
-    rounded-lg shadow-md
-    bg-[var(--bg-primary)]
+    w-full max-w-[340px]
+    p-6 shadow-md
+    rounded-lg bg-[var(--bg-primary)]
     ${className}
     `}
     >
-      {/* !my because of figure {margin: 0;} in index.css */}
       <figcaption className="flex gap-4">
         <img
-          className="w-12 h-12 rounded-full"
+          className="w-12 h-12 shrink-0 rounded-full"
           src={img}
           alt={`${name}'s profile picture`}
           width={48}
           height={48}
         />
-        <div className="grow min-w-0">
+        <div className="min-w-0 grow">
           <p className="text-lg font-semibold text-[var(--color-primary)] wrap-anywhere">
             {name}
           </p>
@@ -39,7 +36,7 @@ export default function TestimonialCardTailwind({
         </div>
       </figcaption>
       <blockquote className="grow">
-        <p className="text-base font-normal text-[var(--color-secondary)] wrap-break-word">
+        <p className="text-base font-normal text-[var(--color-secondary)] wrap-anywhere">
           {text}
         </p>
       </blockquote>
