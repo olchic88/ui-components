@@ -152,7 +152,7 @@
   color: var(--color-secondary);
   border: 0.5px solid #fff;
   box-shadow: none;
-  background-color: none;
+  background-color: transparent;
 }
 
 .button-notFound {
