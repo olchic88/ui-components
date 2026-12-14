@@ -9,7 +9,7 @@ export default function HeroSectionSimpleHTML() {
       <div className="hero-section hero-section-showcase">
         <div className="hero-content">
           <div className="hero-header">
-            <h3 className="hero-title">Well crafted abstract images</h3>
+            <h4 className="hero-title">Well crafted abstract images</h4>
             <p className="hero-description">
               High quality abstract images for your projects, wallpaper and
               presentations.
@@ -19,7 +19,7 @@ export default function HeroSectionSimpleHTML() {
             <div className="hero-actions-btn">
               <Link
                 className="ax-button button button-secondary button-size-xl"
-                href="#"
+                to="#"
               >
                 Learn more
               </Link>
@@ -27,7 +27,7 @@ export default function HeroSectionSimpleHTML() {
             <div className="hero-actions-btn">
               <Link
                 className="ax-button button button-primary button-size-xl"
-                href="#"
+                to="#"
               >
                 See pricing
               </Link>
@@ -38,8 +38,8 @@ export default function HeroSectionSimpleHTML() {
           src={prism}
           className="hero-banner"
           alt="Colorful abstract geometric shapes"
-          width={696}
-          height={526}
+          width={1392}
+          height={1052}
         />
       </div>
     </div>

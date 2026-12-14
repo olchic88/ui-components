@@ -93,6 +93,13 @@ blockquote {
   border-width: 0;
 }
 
+.container-section {
+  padding: 16px;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
 .badge {
   padding: 3px 10px;
   border-radius: 9999px;

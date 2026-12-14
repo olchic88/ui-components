@@ -44,6 +44,11 @@
   color: var(--color-secondary);
 }
 
+.showcase-section .showcase-subtitle {
+  text-align: left;
+  margin-left: 16px;
+}
+
 .showcase-center {
   display: flex;
   justify-content: center;

@@ -1,4 +1,3 @@
-import { Link } from "react-router";
 import "./heroSectionSimple.css";
 import ButtonReact from "../../../ui/Button/ButtonReact";
 
@@ -18,7 +17,7 @@ export default function HeroSectionSimpleReact({
     <section className="hero-section">
       <div className="hero-content">
         <div className="hero-header">
-          <h3 className="hero-title">{title}</h3>
+          <h4 className="hero-title">{title}</h4>
           <p className="hero-description">{description}</p>
         </div>
         <div className="hero-actions">
@@ -28,6 +27,7 @@ export default function HeroSectionSimpleReact({
               to={secondaryButtonTo}
               variant="secondary"
               size="xl"
+              onClick={(event) => event.preventDefault()}
             >
               {secondaryButtonText}
             </ButtonReact>
@@ -38,6 +38,7 @@ export default function HeroSectionSimpleReact({
               to={primaryButtonTo}
               variant="primary"
               size="xl"
+              onClick={(event) => event.preventDefault()}
             >
               {primaryButtonText}
             </ButtonReact>
