@@ -1,9 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router";
 import { Suspense } from "react";
 import ShowcasePage from "./pages/ShowcasePage.jsx";
-import HeroSectionFeatureBulletsHTMLPage from "./pages/HeroSectionFeaturesHTMLPage.jsx";
-import HeroSectionFeatureBulletsReactPage from "./pages/HeroSectionFeaturesReactPage.jsx";
-import HeroSectionFeatureBulletsTailwindPage from "./pages/HeroSectionFeaturesTailwindPage.jsx";
+
 import FeatureSectionImageHTMLPage from "./pages/FeatureSectionImageHTMLPage.jsx";
 import FeatureSectionImageReactPage from "./pages/FeatureSectionImageReactPage.jsx";
 import FeatureSectionImageTailwindPage from "./pages/FeatureSectionImageTailwindPage.jsx";
@@ -44,18 +42,6 @@ function App() {
                 <ShowcasePage />
               </>
             }
-          />
-          <Route
-            path="/hero-feature-bullets-html"
-            element={<HeroSectionFeatureBulletsHTMLPage />}
-          />
-          <Route
-            path="/hero-feature-bullets-react"
-            element={<HeroSectionFeatureBulletsReactPage />}
-          />
-          <Route
-            path="/hero-feature-bullets-tailwind"
-            element={<HeroSectionFeatureBulletsTailwindPage />}
           />
           <Route
             path="/feature-section-image-right-html"

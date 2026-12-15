@@ -1,45 +1,19 @@
-import { Link } from "react-router";
 import HeroSectionFeaturesHTML from "../marketing/HeroSectionFeatures/HeroSectionFeaturesHTML";
 import HeroSectionFeaturesReactShowcase from "../marketing/HeroSectionFeatures/HeroSectionFeaturesReactShowcase";
-import HeroSectionFeaturesTailwind from "../marketing/HeroSectionFeatures/HeroSectionFeaturesTailwind";
-import prismFeatureBullets from "../marketing/HeroSectionFeatures/prismFeatureBullets.webp";
-import { LinkIcon } from "../../icons";
+import HeroSectionFeaturesTailwindShowcase from "../marketing/HeroSectionFeatures/HeroSectionFeaturesTailwindShowcase";
 
 export default function HeroSectionFeaturesShowcase() {
   return (
-    <section className="showcase">
-      <h2 className="section-title">Hero Section Features (HTML+CSS)</h2>
+    <section className="showcase showcase-section">
+      <h2 className="showcase-title">Hero Section Features</h2>
+      <h3 className="showcase-subtitle">HTML + CSS</h3>
       <HeroSectionFeaturesHTML />
-      <Link to="/hero-feature-bullets-html" className="view-full-link">
-        View full page
-        <LinkIcon />
-      </Link>
 
-      <h2 className="section-title">Hero Section Features (React)</h2>
+      <h3 className="showcase-subtitle">React + CSS</h3>
       <HeroSectionFeaturesReactShowcase />
-      <Link to="/hero-feature-bullets-react" className="view-full-link">
-        View full page
-        <LinkIcon />
-      </Link>
 
-      <h2 className="section-title">Hero Section Features (React+Tailwind)</h2>
-      <HeroSectionFeaturesTailwind
-        title="Premium abstract images"
-        bullets={[
-          { id: 1, text: "Minimum 5K image resolution" },
-          { id: 2, text: "Various format variants available" },
-          { id: 3, text: "Retina display support" },
-        ]}
-        src={prismFeatureBullets}
-        alt="Colorful abstract geometric shapes"
-        width={696}
-        height={526}
-        fullpage={false}
-      />
-      <Link to="/hero-feature-bullets-tailwind" className="view-full-link">
-        View full page
-        <LinkIcon />
-      </Link>
+      <h3 className="showcase-subtitle">React + Tailwind CSS</h3>
+      <HeroSectionFeaturesTailwindShowcase />
     </section>
   );
 }

@@ -1,7 +1,6 @@
 import HeroSectionSimpleHTML from "../marketing/HeroSectionSimple/HeroSectionSimpleHTML";
 import HeroSectionSimpleReactShowcase from "../marketing/HeroSectionSimple/HeroSectionSimpleReactShowcase";
 import HeroSectionSimpleTailwindShowcase from "../marketing/HeroSectionSimple/HeroSectionSimpleTailwindShowcase";
-import prism from "../marketing/HeroSectionSimple/prism.webp";
 
 export default function HeroSectionSimpleShowcase() {
   return (

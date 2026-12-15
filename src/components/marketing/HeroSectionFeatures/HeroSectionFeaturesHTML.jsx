@@ -1,15 +1,14 @@
 import "./heroSectionFeatures.css";
+import { Link } from "react-router";
 import prismFeatureBullets from "./prismFeatureBullets.webp";
 
-export default function HeroSectionFeatureBulletsHTML() {
+export default function HeroSectionFeaturesHTML() {
   return (
     <div className="container-section">
-      <div className="hero-section-feature-bullets hero-section-feature-bullets-showcase">
-        <div className="hero-feature-bullets-content">
-          <h3 className="hero-feature-bullets-title">
-            Premium abstract images
-          </h3>
-          <ul className="hero-feature-bullets">
+      <div className="hero-section-features hero-section-features-showcase">
+        <div className="hero-features-content">
+          <h4 className="hero-features-title">Premium abstract images</h4>
+          <ul className="hero-features-bullets">
             <li>
               <svg
                 width="24"
@@ -71,25 +70,33 @@ export default function HeroSectionFeatureBulletsHTML() {
               Retina display support
             </li>
           </ul>
-          <div className="hero-feature-bullets-actions">
-            <div className="hero-feature-bullets-actions-btn">
-              <a className="hero-feature-bullets-btn btn-secondary" href="#">
+          <div className="hero-features-actions">
+            <div className="hero-features-actions-btn">
+              <Link
+                className="ax-button button button-secondary button-size-xl"
+                to="#"
+                onClick={(event) => event.preventDefault()}
+              >
                 Learn more
-              </a>
+              </Link>
             </div>
-            <div className="hero-feature-bullets-actions-btn">
-              <a className="hero-feature-bullets-btn btn-primary" href="#">
+            <div className="hero-features-actions-btn">
+              <Link
+                className="ax-button button button-primary button-size-xl"
+                to="#"
+                onClick={(event) => event.preventDefault()}
+              >
                 See pricing
-              </a>
+              </Link>
             </div>
           </div>
         </div>
         <img
           src={prismFeatureBullets}
-          className="hero-feature-bullets-banner"
+          className="hero-features-banner"
           alt="Colorful abstract geometric shapes"
-          width={696}
-          height={526}
+          width={1392}
+          height={1052}
         />
       </div>
     </div>
