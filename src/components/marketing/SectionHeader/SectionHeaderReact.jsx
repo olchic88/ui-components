@@ -4,7 +4,7 @@ export default function SectionHeaderReact({
   supportingText,
   title,
   subtitle,
-  heading = "h2",
+  heading = "h4",
   className = "",
   supportingTextClassName = "",
   titleClassName = "",

@@ -2,9 +2,7 @@ import { BrowserRouter, Routes, Route } from "react-router";
 import { Suspense } from "react";
 import ShowcasePage from "./pages/ShowcasePage.jsx";
 
-import FeatureSectionImageHTMLPage from "./pages/FeatureSectionImageHTMLPage.jsx";
-import FeatureSectionImageReactPage from "./pages/FeatureSectionImageReactPage.jsx";
-import FeatureSectionImageTailwindPage from "./pages/FeatureSectionImageTailwindPage.jsx";
+
 import FeatureSectionGridHTMLPage from "./pages/FeatureSectionGridHTMLPage.jsx";
 import FeatureSectionGridReactPage from "./pages/FeatureSectionGridReactPage.jsx";
 import FeatureSectionGridTailwindPage from "./pages/FeatureSectionGridTailwindPage.jsx";
@@ -43,30 +41,8 @@ function App() {
               </>
             }
           />
-          <Route
-            path="/feature-section-image-right-html"
-            element={<FeatureSectionImageHTMLPage side="right" />}
-          />
-          <Route
-            path="/feature-section-image-left-html"
-            element={<FeatureSectionImageHTMLPage side="left" />}
-          />
-          <Route
-            path="/feature-section-image-right-react"
-            element={<FeatureSectionImageReactPage side="right" />}
-          />
-          <Route
-            path="/feature-section-image-left-react"
-            element={<FeatureSectionImageReactPage side="left" />}
-          />
-          <Route
-            path="/feature-section-image-right-tailwind"
-            element={<FeatureSectionImageTailwindPage side="right" />}
-          />
-          <Route
-            path="/feature-section-image-left-tailwind"
-            element={<FeatureSectionImageTailwindPage side="left" />}
-          />
+         
+          
           <Route
             path="/feature-section-grid-html"
             element={<FeatureSectionGridHTMLPage />}

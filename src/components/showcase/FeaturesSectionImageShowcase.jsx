@@ -1,64 +1,23 @@
-import { Link } from "react-router";
 import FeaturesSectionImageHTML from "../marketing/FeaturesSectionImage/FeaturesSectionImageHTML";
 import { featuresSectionImageData } from "../marketing/FeaturesSectionImage/featuresSectionImageData";
 import FeaturesSectionImageReactShowcase from "../marketing/FeaturesSectionImage/FeaturesSectionImageReactShowcase";
-import FeaturesSectionImageTailwind from "../marketing/FeaturesSectionImage/FeaturesSectionImageTailwind";
+import FeaturesSectionImageTailwindShowcase from "../marketing/FeaturesSectionImage/FeaturesSectionImageTailwindShowcase";
 import unsplashLeft from "../marketing/FeaturesSectionImage/unsplashLeft.webp";
 import unsplashRight from "../marketing/FeaturesSectionImage/unsplashRight.webp";
-import { LinkIcon } from "../../icons";
 
 export default function FeaturesSectionImageShowcase() {
   return (
-    <section className="showcase">
-      <h2 className="section-title">Features Section Side Image (HTML+CSS)</h2>
+    <section className="showcase showcase-section">
+      <h2 className="showcase-title">Features Section Side Image</h2>
+      <h3 className="showcase-subtitle">HTML + CSS</h3>
       <FeaturesSectionImageHTML side="right" />
-      <Link to="/feature-section-image-right-html" className="view-full-link">
-        View full page
-        <LinkIcon />
-      </Link>
       <FeaturesSectionImageHTML side="left" />
-      <Link to="/feature-section-image-left-html" className="view-full-link">
-        View full page
-        <LinkIcon />
-      </Link>
-      <h2 className="section-title">Features Section Side Image (React)</h2>
+
+      <h3 className="showcase-subtitle">React + CSS</h3>
       <FeaturesSectionImageReactShowcase />
-      <Link to="/feature-section-image-right-react" className="view-full-link">
-        View full page
-        <LinkIcon />
-      </Link>
-      <Link to="/feature-section-image-left-react" className="view-full-link">
-        View full page
-        <LinkIcon />
-      </Link>
-      <h2 className="section-title">
-        Features Section Side Image (React+Tailwind)
-      </h2>
-      <FeaturesSectionImageTailwind
-        side="right"
-        fullpage={false}
-        {...featuresSectionImageData.right}
-      />
-      <Link
-        to="/feature-section-image-right-tailwind"
-        className="view-full-link"
-      >
-        View full page
-        <LinkIcon />
-      </Link>
-      <FeaturesSectionImageTailwind
-        side="left"
-        heading={true}
-        fullpage={false}
-        {...featuresSectionImageData.left}
-      />
-      <Link
-        to="/feature-section-image-left-tailwind"
-        className="view-full-link"
-      >
-        View full page
-        <LinkIcon />
-      </Link>
+
+      <h3 className="showcase-subtitle">React + Tailwind CSS</h3>
+      <FeaturesSectionImageTailwindShowcase />
     </section>
   );
 }

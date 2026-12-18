@@ -3,6 +3,9 @@ import "./featuresSectionImage.css";
 
 export default function FeaturesSectionImageReact({
   side,
+  supportingText,
+  title,
+  subtitle,
   features,
   image,
   alt,
@@ -12,24 +15,14 @@ export default function FeaturesSectionImageReact({
   return (
     <section className={`feature-section feature-section-image-${side}`}>
       <SectionHeaderReact
-        supportingText={
-          side === "right" ? "High quality images" : "Best-in-class support"
-        }
-        title={
-          side === "right"
-            ? "For designers, by designers"
-            : "Convenience and licensing that empowers"
-        }
-        subtitle={
-          side === "right"
-            ? "Unleash boundless creativity with a large repository of images optimized for designers"
-            : "In a world where storytelling constantly evolves, don't let licensing and poor support hold you down"
-        }
+        supportingText={supportingText}
+        title={title}
+        subtitle={subtitle}
         titleClassName={side === "left" ? "section-header-title-left" : ""}
         subtitleClassName={
           side === "left" ? "section-header-subtitle-left" : ""
         }
-      ></SectionHeaderReact>
+      />
 
       <div className="feature-section-content">
         <ul className="feature-section-features">
